@@ -1,0 +1,5 @@
+torchvision
+torchaudio
+torch
+opencv-python
+matplotlib
